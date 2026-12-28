@@ -18,3 +18,6 @@ An AI-powered academic question solver built using Python, Streamlit, and Groq A
 - Streamlit
 - Groq API
 - Pillow
+
+
+🌐 **Live Demo:** aiquestionsolver20-ovpgqd3xiafyzd8nxyappce 🚀
