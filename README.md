@@ -20,4 +20,6 @@ An AI-powered academic question solver built using Python, Streamlit, and Groq A
 - Pillow
 
 
-🌐 **Live Demo:** aiquestionsolver20-ovpgqd3xiafyzd8nxyappce 🚀
+
+🌐 **Live Demo:** [Click Here to Use AI Question Solver](aiquestionsolver20-ovpgqd3xiafyzd8nxyappce) 🚀
+
